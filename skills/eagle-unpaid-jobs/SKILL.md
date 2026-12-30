@@ -9,8 +9,10 @@ Run this after each round of `eagle-invoice-filing`. Compare the jobs we did wit
 invoices on file, find out why each gap exists, then draft a kind reminder to the people
 who really owe us.
 
-**A missing invoice is not proof that someone hasn't paid.** Never list a customer as
-unpaid, or draft a reminder, on the missing file alone.
+**Invoices are not scanned until they are paid.** A scanned invoice means paid, even if
+"payment due" is handwritten on it (the PAID stamp goes on later). A finished job with no
+scanned invoice is **open**. Open is not the same as unpaid: the paper may be missing or
+still waiting to be scanned, so never draft a reminder on the missing file alone.
 
 ## Step 1: List the completed jobs (Google Calendar, primary)
 
@@ -37,8 +39,7 @@ unpaid, or draft a reminder, on the missing file alone.
   fits this job, since an old invoice at the same address does not count.
 - Also try town aliases from `eagle-invoice-filing`, and villages (Auburndale is Newton).
 - A proposal still in `{Town} Proposals` supports "not filed yet".
-- Toll Brothers pays later on account. A scan in that folder does not prove it was paid, so
-  report Toll separately.
+- Toll Brothers pays later on account, so report open Toll jobs separately.
 
 ## Step 3: Check Gmail for the story (include Trash)
 
